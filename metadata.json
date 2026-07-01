@@ -1,0 +1,6 @@
+{
+  "name": "E-Commerce Store",
+  "description": "A high-performance full-stack e-commerce website built with React, Tailwind CSS, Node.js, and a MongoDB-style local database, complete with product discovery, cart, checkout, reviews, and a Gemini-powered AI Shopping Assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
