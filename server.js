@@ -10,7 +10,7 @@ const PORT = 3000;
 app.use(express.json());
 
 // --- MONGODB CONNECTION ---
-const MONGODB_URI = process.env.MONGODB_URI || "mongodb://localhost:27017/ecommerce";
+const MONGODB_URI = process.env.MONGODB_URI || "mongodb+srv://melakugebriel3_db_user:03mUhMwxeHexO8nK@cluster0.aicqcig.mongodb.net/";
 
 mongoose
   .connect(MONGODB_URI)
